@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark" />
+<meta name="robots" content="noindex" />
+<title>Client Login — Kenira, Inc.</title>
+<meta name="description" content="Client login for Kenira, Inc.">
+<link rel="icon" href="/favicon.ico">
+<style>
+:root{color-scheme:dark;--paper:#121310;--ink:#f2f1e9;--muted:#aaa99e;--line:#3b3c36;--signal:#ff5438;--white:#f7f6ef;--pad:20px;--serif:Georgia,"Times New Roman",serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:var(--paper)}
+body{background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 var(--pad)}
+.site-head{height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:80;background:rgba(18,19,16,.92);backdrop-filter:blur(14px)}
+.discipline{text-decoration:none;display:flex;align-items:center;gap:15px}
+.wordmark{display:inline-flex;align-items:flex-end;white-space:nowrap;line-height:.72;color:var(--ink)}
+.wordmark-main{font-size:31px;font-weight:750;letter-spacing:-.095em}
+.wordmark-serif{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--signal);letter-spacing:-.11em}
+.wordmark-inc{font-size:7px;line-height:1;text-transform:uppercase;letter-spacing:.11em;margin:0 0 1px 8px;padding-bottom:2px;border-bottom:1px solid currentColor}
+.nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.nav-link{text-decoration:none;padding:10px 13px;font-size:15px;color:var(--muted)}
+.nav-link:hover,.nav-link.active{color:var(--ink)}
+.login-main{padding:88px 0 96px}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--signal);margin-bottom:18px}
+.login-main h1{font-size:clamp(44px,7vw,72px);line-height:1;letter-spacing:-.04em;font-weight:750;margin-bottom:16px}
+.login-main h1 em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--signal)}
+.lede{color:var(--muted);font-size:18px;max-width:52ch;margin-bottom:40px}
+.login-card{max-width:480px;border:1px solid var(--line);border-radius:18px;padding:40px 36px;background:linear-gradient(180deg,#1a1b15,#141510);position:relative;overflow:hidden}
+.login-card:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--signal)}
+.login-card label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:0 0 8px}
+.login-card input{width:100%;background:var(--paper);border:1px solid var(--line);border-radius:100px;color:var(--ink);padding:15px 22px;font-size:15px;margin-bottom:20px}
+.login-card input:focus{outline:2px solid var(--signal);border-color:transparent}
+.login-card button{width:100%;background:var(--signal);color:var(--white);border:0;border-radius:100px;padding:15px 32px;font-size:15px;font-weight:650;cursor:pointer}
+.login-card button:hover{background:#e0442c}
+.login-note{display:none;margin-top:20px;color:var(--muted);font-size:14.5px}
+.login-note a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.login-help{margin-top:24px;color:var(--muted);font-size:14.5px}
+.login-help a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.site-foot{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 44px;color:var(--muted);font-size:13px}
+.site-foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.site-foot a{text-decoration:none}
+.site-foot a:hover{color:var(--ink)}
+@media(max-width:760px){
+  .site-head{height:auto;min-height:68px;padding-top:10px;padding-bottom:10px}
+  .wordmark-main{font-size:27px}
+  .nav-link{padding:8px 7px;font-size:13.5px}
+  .login-main{padding:56px 0 72px}
+  .login-card{padding:32px 24px}
+}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <a class="discipline" href="/" aria-label="Kenira, Inc. — home"><span class="wordmark" aria-hidden="true"><span class="wordmark-main">ken<span class="wordmark-serif">ira</span></span><span class="wordmark-inc">inc.</span></span></a>
+  <nav class="nav" aria-label="Site navigation">
+    <a class="nav-link" href="/">Home</a>
+    <a class="nav-link" href="/#services">Services</a>
+    <a class="nav-link" href="/#work">Work</a>
+    <a class="nav-link" href="/blog/">Blog</a>
+    <a class="nav-link" href="/#about">About</a>
+    <a class="nav-link" href="/#contact">Contact</a>
+    <a class="nav-link active" href="/login/" aria-current="page">Client Login</a>
+  </nav>
+</header>
+
+<main class="wrap login-main">
+  <div class="kicker">Kenira, Inc. — Clients</div>
+  <h1>Client <em>login.</em></h1>
+  <p class="lede">Your project files, drafts, and delivery links, in one place.</p>
+
+  <div class="login-card">
+    <form id="login-form" novalidate>
+      <label for="login-email">Email</label>
+      <input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+      <label for="login-password">Password</label>
+      <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
+      <button type="submit">Sign in</button>
+      <p class="login-note" id="login-note">Client accounts are not switched on yet. Email me at <a href="mailto:contact@kenirainc.com">contact@kenirainc.com</a> and I will send your files and access directly.</p>
+    </form>
+    <p class="login-help">Need access? Email <a href="mailto:contact@kenirainc.com">contact@kenirainc.com</a> or call <a href="tel:+12676520409">(267) 652-0409</a>.</p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Kenira, Inc. &nbsp;·&nbsp; Based in Pennsylvania &nbsp;·&nbsp; Serving the East Coast</span>
+    <span><a href="/">Home</a> &nbsp;·&nbsp; <a href="/blog/">Blog</a> &nbsp;·&nbsp; <a href="/#contact">Contact</a> &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('login-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('login-note').style.display = 'block';
+});
+</script>
+</body>
+</html>
