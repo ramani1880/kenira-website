@@ -386,6 +386,12 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
 .hero-scene .bird{animation:birdLoop 15s linear infinite}.hero-scene .bird-a{left:0;top:20%}.hero-scene .bird-b{left:0;top:13%;animation-duration:19s;animation-delay:-7s}
 .hero-scene .sun{animation:sunPulse 7s ease-in-out infinite alternate}
 @keyframes ridgeLoop{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}@keyframes cloudLoop{from{transform:translate3d(-35vw,0,0)}to{transform:translate3d(115vw,-18px,0)}}@keyframes birdLoop{from{transform:translate3d(-12vw,12px,0)}to{transform:translate3d(112vw,-46px,0)}}@keyframes sunPulse{from{transform:scale(1)}to{transform:scale(1.09)}}
+
+/* Moving landscape: layered parallax hills like a camera drifting forward */
+.hero-scene .ridge{overflow:visible}
+.hero-scene .ridge:before,.hero-scene .ridge:after{content:"";position:absolute;left:0;width:200%;background-repeat:repeat-x;background-size:50% 100%;pointer-events:none}
+.hero-scene .ridge:before{bottom:18%;height:72%;background-image:radial-gradient(ellipse at 22% 100%,rgba(52,22,51,.88) 0 36%,transparent 37%),radial-gradient(ellipse at 72% 105%,rgba(52,22,51,.88) 0 40%,transparent 41%);animation:ridgeLoop 22s linear infinite}
+.hero-scene .ridge:after{bottom:-6%;height:58%;background-image:radial-gradient(ellipse at 16% 100%,#170a1d 0 38%,transparent 39%),radial-gradient(ellipse at 66% 105%,#170a1d 0 42%,transparent 43%);animation:ridgeLoop 11s linear infinite}
 </style>
 </head>
 <body>
