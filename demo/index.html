@@ -22,6 +22,7 @@
 <button type="button" class="active" data-panel="overview" role="tab" aria-selected="true">Overview</button>
 <button type="button" data-panel="review" role="tab" aria-selected="false">Review &amp; approve</button>
 <button type="button" data-panel="files" role="tab" aria-selected="false">Files</button>
+<button type="button" id="reset-demo">Reset demo</button>
 </div>
 
 <section class="panel active" id="overview">
@@ -69,7 +70,7 @@ document.getElementById('changes-btn').addEventListener('click',function(){docum
 document.getElementById('send-change-btn').addEventListener('click',function(){var text=document.getElementById('change-text').value.trim();document.getElementById('review-status').textContent=text?'Status: change request saved in demo.':'Status: type a change first.';});
 document.querySelectorAll('.download').forEach(function(btn){btn.addEventListener('click',function(){var name=btn.getAttribute('data-file');var blob=new Blob(['Kenira demo download\n\n'+name+'\nSample file for the demo portal.'],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-demo.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);var body='Kenira demo download\n\n'+name+'\nSample file for the demo portal.';var m=document.getElementById('dl-manifest');if(m){m.hidden=false;m.textContent=body;m.scrollIntoView({behavior:'smooth',block:'nearest'});}document.getElementById('file-status').textContent='Download started: '+name+'. File details are shown below.';});});
 })();
-document.getElementById('reset-demo').addEventListener('click',function(){document.querySelectorAll('[data-tab]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-tab')==='overview');});document.querySelectorAll('.panel').forEach(function(x){x.classList.toggle('active',x.id==='overview');});document.getElementById('review-status').textContent='Status: waiting for review.';document.getElementById('change-box').classList.remove('open');document.getElementById('change-text').value='';document.getElementById('file-status').textContent='Demo downloads are sample text files.';var m=document.getElementById('dl-manifest');if(m){m.hidden=true;m.textContent='';}});
+document.getElementById('reset-demo').addEventListener('click',function(){show('overview');document.getElementById('review-status').textContent='Status: waiting for review.';document.getElementById('change-box').classList.remove('open');document.getElementById('change-text').value='';document.getElementById('file-status').textContent='Demo downloads are sample text files.';var m=document.getElementById('dl-manifest');if(m){m.hidden=true;m.textContent='';}});
 </script>
 </body>
 </html>
