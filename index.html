@@ -375,6 +375,9 @@
 /* Full-bleed hero + phone fit */
 html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100vw;transform:translateX(-50%)}
 @media(max-width:760px){.hero-scene .sun{right:4%;top:24%;width:82px;height:82px}.hero-scene .cloud-a{left:2%;top:9%;width:170px}.hero-scene .cloud-b{left:38%;top:5%;width:150px}.hero-scene .bird-a{left:8%;top:18%}.hero-scene .bird-b{left:48%;top:12%}.hero-hud{left:0;right:0}}
+
+/* Final hero containment + visible mountain drift */
+.hero-scene .sun{right:16%}.hero-scene .ridge{animation:ridgeMove 10s ease-in-out infinite alternate}.hero-hud{left:24px;right:24px}@keyframes ridgeMove{from{transform:translate3d(-90px,0,0)}to{transform:translate3d(90px,0,0)}}
 </style>
 </head>
 <body>
