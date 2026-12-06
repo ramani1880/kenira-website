@@ -392,6 +392,11 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
 .hero-scene .ridge:before,.hero-scene .ridge:after{content:"";position:absolute;left:0;width:200%;background-repeat:repeat-x;background-size:50% 100%;pointer-events:none}
 .hero-scene .ridge:before{bottom:18%;height:72%;background-image:radial-gradient(ellipse at 22% 100%,rgba(52,22,51,.88) 0 36%,transparent 37%),radial-gradient(ellipse at 72% 105%,rgba(52,22,51,.88) 0 40%,transparent 41%);animation:ridgeLoop 22s linear infinite}
 .hero-scene .ridge:after{bottom:-6%;height:58%;background-image:radial-gradient(ellipse at 16% 100%,#170a1d 0 38%,transparent 39%),radial-gradient(ellipse at 66% 105%,#170a1d 0 42%,transparent 43%);animation:ridgeLoop 11s linear infinite}
+
+/* Words stay still; only the background photo/landscape moves like a recording */
+.view.active .hero-line>span{animation:none!important;transform:none!important}
+.hero-scene{animation:scenePan 18s ease-in-out infinite alternate}
+@keyframes scenePan{from{background-position:50% 50%}to{background-position:56% 46%}}
 </style>
 </head>
 <body>
