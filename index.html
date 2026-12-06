@@ -436,6 +436,11 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
 .hero-scene{animation:cameraDrift 44s ease-in-out infinite alternate!important}
 .hero-scene .ridge{animation:ridgeLoop 110s linear infinite!important}.hero-scene .ridge:before{animation:ridgeLoop 70s linear infinite!important}.hero-scene .ridge:after{animation:ridgeLoop 40s linear infinite!important}
 @keyframes ridgeLoop{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* Seamless fullscreen theme + continuous camera pan */
+body{background:#0b0710}.view{background:linear-gradient(180deg,#2b1530 0%,#171019 38%,#0b0710 100%)}
+.chapter:after{height:80px;opacity:.4}
+.hero-scene{animation:cameraPan 60s linear infinite!important}@keyframes cameraPan{from{transform:translate3d(-0.7%,0,0) scale(1.07)}to{transform:translate3d(0.7%,0,0) scale(1.07)}}
 </style>
 </head>
 <body>
