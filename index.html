@@ -467,6 +467,17 @@ body{background:#0b0710}.view{background:#0b0710}
 @keyframes mLoop{from{transform:translateX(0)}to{transform:translateX(-1440px)}}
 
 .mountains{height:72%!important}.hero-scene .sun{bottom:42%!important}
+
+/* Full-bleed, seamless sections, phone formatting */
+.hero,.chapter{width:100vw;margin-left:calc(50% - 50vw)}
+.industries,.path,.view{background:#0b0710!important}
+@media(max-width:760px){
+ .site-header{flex-wrap:wrap}.site-header nav{order:3;width:100%;overflow-x:auto;white-space:nowrap}
+ .hero h1{font-size:clamp(44px,13vw,64px)!important;line-height:.95}
+ .hero-side{flex-direction:column;gap:8px;align-items:flex-start}
+ .chapter h2{font-size:clamp(38px,11vw,56px)!important}
+ .mountains{height:60%!important}.hero-scene .sun{width:120px!important;height:120px!important;right:8%!important;bottom:46%!important}
+}
 </style>
 </head>
 <body>
