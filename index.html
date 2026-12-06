@@ -418,6 +418,11 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
 .work-card{grid-column:span 7}.work-card:nth-child(2){grid-column:6/span 7;margin-top:12vw}.work-card:nth-child(3){grid-column:2/span 8;margin-top:5vw}
 .phone-link{color:var(--ink);text-decoration:none;white-space:nowrap}.hero-phone{display:inline-block;margin-top:18px;color:#f2f1e9;text-decoration:none;border-bottom:1px solid #fd5538}
 @media(max-width:760px){.work-card,.work-card:nth-child(2),.work-card:nth-child(3){grid-column:1;margin-top:34px}.work-card:first-child{margin-top:0}.hero-scene .sun{left:60%;top:34%;width:min(38vw,200px)}}
+
+/* Smooth camera-recording drift: transform-only, locked HUD */
+.hero{contain:layout paint}.hero-scene{animation:cameraDrift 44s ease-in-out infinite alternate;will-change:transform}
+.hero-scene .ridge,.hero-scene .ridge:before,.hero-scene .ridge:after,.hero-scene .cloud,.hero-scene .bird{will-change:transform}
+@keyframes cameraDrift{from{transform:translate3d(-0.7%,-0.3%,0) scale(1.06) rotate(-0.12deg)}to{transform:translate3d(0.7%,0.4%,0) scale(1.09) rotate(0.12deg)}}
 </style>
 </head>
 <body>
@@ -446,7 +451,7 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
       <div class="hero wrap"><div class="hero-scene" aria-hidden="true"><div class="sun"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="bird bird-a">⌒</div><div class="bird bird-b">⌒</div><div class="ridge"></div></div><div class="hero-hud" aria-hidden="true"><span><span class="rec-dot"></span>REC</span><span>4K · 24 fps · golden hour</span><span id="hero-timecode">00:00:00:00</span></div>
         <h1><span class="hero-line"><span>Stories that <em>move.</em></span></span><span class="hero-line"><span>Images that stay.</span></span></h1>
         <p class="hero-copy">Kenira creates custom films, photography, aerial work and motion design for ideas that deserve to be seen clearly.</p>
-        <div class="hero-side"><span>Full-service production</span><span class="scroll-cue">Explore</span></div>
+        <div class="hero-side"><a class="hero-phone" href="tel:+12676520409">(267) 652-0409</a><span>Full-service production</span><span class="scroll-cue">Explore</span></div>
       </div>
       <div class="film-strip" aria-hidden="true"><div class="marquee"><span>Film <i>•</i> Photography <i>•</i> Aerial <i>•</i> Motion <i>•</i> Film <i>•</i> Photography <i>•</i> Aerial <i>•</i> Motion <i>•</i></span><span>Film <i>•</i> Photography <i>•</i> Aerial <i>•</i> Motion <i>•</i> Film <i>•</i> Photography <i>•</i> Aerial <i>•</i> Motion <i>•</i></span></div></div>
       <div class="feature-image">
