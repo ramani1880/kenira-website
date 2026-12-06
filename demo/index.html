@@ -1,1 +1,74 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="robots" content="noindex"><title>Demo Portal — Kenira, Inc.</title><link rel="icon" href="/favicon.ico"><style>body{margin:0;background:#121310;color:#f2f1e9;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;border-bottom:1px solid #3b3c36;background:rgba(18,19,16,.94)}header a{color:#f2f1e9;text-decoration:none}.logo{font-size:28px;font-weight:750;letter-spacing:-.08em}.logo em{font-family:Georgia,serif;color:#ff5438;font-weight:400}nav{display:flex;gap:14px;flex-wrap:wrap}nav a{color:#aaa99e}.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 70px}.banner{height:150px;border-radius:18px;background:linear-gradient(180deg,#5b2745,#a64f55 55%,#21102b);position:relative;overflow:hidden}.banner:before{content:"";position:absolute;right:12%;top:18px;width:92px;height:92px;border-radius:50%;background:#ffe9b8;box-shadow:0 0 70px rgba(255,220,150,.55)}.banner:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-55px;height:110px;background:radial-gradient(ellipse at 25% 100%,#341633 0 42%,transparent 43%),radial-gradient(ellipse at 75% 105%,#170a1d 0 44%,transparent 45%)}.tabs{display:flex;gap:10px;margin:22px 0}.tabs a{color:#f2f1e9;text-decoration:none;border:1px solid #3b3c36;border-radius:999px;padding:8px 14px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card{border:1px solid #3b3c36;border-radius:16px;padding:18px;background:linear-gradient(180deg,rgba(217,130,99,.08),#1a1b15);margin-top:14px}.card b{font-size:30px;display:block}.muted{color:#aaa99e}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #3b3c36;padding:10px;text-align:left}@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}nav a{font-size:13px}}</style></head><body><header><a class="logo" href="/">ken<em>ira</em> inc.</a><nav><a href="/">Home</a><a href="/#services">Services</a><a href="/#work">Work</a><a href="/blog/">Blog</a><a href="/#about">About</a><a href="/#contact">Contact</a><a href="/login/">Client Login</a></nav><a href="tel:+12676520409" style="color:inherit;text-decoration:none;white-space:nowrap">(267) 652-0409</a></header><main class="wrap"><div class="banner" aria-hidden="true"></div><p class="muted">Good morning</p><h1>Riverside campus launch</h1><p class="muted">Sample project data for this preview.</p><div class="tabs"><a href="#overview">Overview</a><a href="#review">Review &amp; approve</a><a href="#files">Files</a></div><div class="grid" id="overview"><div class="card"><b>3</b>Active projects</div><div class="card"><b>1</b>Awaiting your review</div><div class="card"><b>Jan 14</b>Next shoot day</div><div class="card"><b>18</b>Files ready</div></div><div class="card"><h2>Projects</h2><p>Riverside campus brand film</p><p>Spring property portfolio</p></div><div class="card" id="review"><h2>Review &amp; approve</h2><p>Riverside campus brand film — review cut ready</p><p class="muted">Approve or request changes from the client portal.</p></div><div class="card" id="files"><h2>Files</h2><table><tr><th>Deliverable</th><th>Status</th></tr><tr><td>Brand film master</td><td>Ready</td></tr><tr><td>Social cutdowns</td><td>Ready</td></tr><tr><td>Aerial selects</td><td>Ready</td></tr></table></div></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>Demo Portal — Kenira, Inc.</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0710;color:#f2f1e9;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}header{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 20px;border-bottom:1px solid #3b3c36;background:rgba(11,7,16,.96);position:sticky;top:0;z-index:10}header a{color:#f2f1e9;text-decoration:none}.logo{font-size:28px;font-weight:750;letter-spacing:-.08em;white-space:nowrap}.logo em{font-family:Georgia,serif;color:#ff5438;font-weight:400}nav{display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end}nav a{color:#aaa99e}.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 70px}.banner{height:150px;border-radius:18px;background:linear-gradient(180deg,#5b2745,#a64f55 55%,#21102b);position:relative;overflow:hidden}.banner:before{content:"";position:absolute;right:12%;top:18px;width:92px;height:92px;border-radius:50%;background:#ffe9b8;box-shadow:0 0 70px rgba(255,220,150,.55)}.banner:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-55px;height:110px;background:radial-gradient(ellipse at 25% 100%,#341633 0 42%,transparent 43%),radial-gradient(ellipse at 75% 105%,#170a1d 0 44%,transparent 45%)}.tabs{display:flex;gap:10px;margin:22px 0;flex-wrap:wrap}.tabs button{color:#f2f1e9;background:transparent;border:1px solid #3b3c36;border-radius:999px;padding:9px 15px;cursor:pointer;font:inherit}.tabs button.active{background:#f2f1e9;color:#121310}.panel{display:none}.panel.active{display:block}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card{border:1px solid #3b3c36;border-radius:16px;padding:18px;background:linear-gradient(180deg,rgba(217,130,99,.08),#1a1b15);margin-top:14px}.card b{font-size:30px;display:block}.muted{color:#aaa99e}.project{display:block;width:100%;text-align:left;color:inherit;background:transparent;border:1px solid #3b3c36;border-radius:12px;padding:14px;margin-top:10px;cursor:pointer;font:inherit}.project.active{border-color:#ff5438}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.btn{border:1px solid #3b3c36;border-radius:999px;padding:11px 16px;background:transparent;color:#f2f1e9;cursor:pointer;font:inherit;text-decoration:none}.btn.primary{background:#ff5438;border-color:#ff5438;color:white}.status{margin-top:14px;color:#f2f1e9}.change-box{display:none;margin-top:14px}.change-box.open{display:block}.change-box textarea{width:100%;min-height:110px;border-radius:14px;border:1px solid #3b3c36;background:#121310;color:#f2f1e9;padding:14px;font:inherit}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #3b3c36;padding:12px 10px;text-align:left}.download{border:1px solid #3b3c36;border-radius:999px;padding:8px 13px;background:transparent;color:#f2f1e9;cursor:pointer;font:inherit}@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}nav a{font-size:13px}header{align-items:flex-start}.wrap{padding-top:20px}.banner{height:120px}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">ken<em>ira</em> inc.</a><nav><a href="/">Home</a><a href="/#services">Services</a><a href="/#work">Work</a><a href="/blog/">Blog</a><a href="/#about">About</a><a href="/#contact">Contact</a><a href="/login/">Client Login</a></nav></header>
+<main class="wrap">
+<div class="banner" aria-hidden="true"></div>
+<p class="muted">Good morning</p>
+<h1>Riverside campus launch</h1>
+<p class="muted">Sample project data for this preview.</p>
+<div class="tabs" role="tablist" aria-label="Demo portal sections">
+<button type="button" class="active" data-panel="overview" role="tab" aria-selected="true">Overview</button>
+<button type="button" data-panel="review" role="tab" aria-selected="false">Review &amp; approve</button>
+<button type="button" data-panel="files" role="tab" aria-selected="false">Files</button>
+</div>
+
+<section class="panel active" id="overview">
+<div class="grid"><div class="card"><b>3</b>Active projects</div><div class="card"><b>1</b>Awaiting your review</div><div class="card"><b>Jan 14</b>Next shoot day</div><div class="card"><b>18</b>Files ready</div></div>
+<div class="card"><h2>Projects</h2>
+<button type="button" class="project active" data-project="Riverside campus brand film">Riverside campus brand film</button>
+<button type="button" class="project" data-project="Spring property portfolio">Spring property portfolio</button>
+<p class="muted">Pick a project, then open Review &amp; approve.</p></div>
+</section>
+
+<section class="panel" id="review">
+<div class="card"><h2>Review &amp; approve</h2>
+<p><span id="review-project">Riverside campus brand film</span> — review cut ready</p>
+<p class="muted">Approve it or request changes. This demo updates on this page only.</p>
+<div class="actions"><button type="button" class="btn primary" id="approve-btn">Approve</button><button type="button" class="btn" id="changes-btn">Request changes</button><a class="btn" href="mailto:contact@kenirainc.com?subject=Kenira%20demo%20portal%20message">Message producer</a></div>
+<div class="change-box" id="change-box"><label for="change-text">What should change?</label><textarea id="change-text" placeholder="Type the change here"></textarea><div class="actions"><button type="button" class="btn primary" id="send-change-btn">Send request</button></div></div>
+<p class="status" id="review-status">Status: waiting for review.</p></div>
+</section>
+
+<section class="panel" id="files">
+<div class="card"><h2>Files</h2>
+<table><tr><th>Deliverable</th><th>Status</th><th></th></tr>
+<tr><td>Brand film master</td><td>Ready</td><td><button type="button" class="download" data-file="Brand film master">Download</button></td></tr>
+<tr><td>Social cutdowns</td><td>Ready</td><td><button type="button" class="download" data-file="Social cutdowns">Download</button></td></tr>
+<tr><td>Aerial selects</td><td>Ready</td><td><button type="button" class="download" data-file="Aerial selects">Download</button></td></tr></table>
+<p class="status" id="file-status">Demo downloads are sample text files.</p></div>
+</section>
+</main>
+<script>
+(function(){
+var tabs=document.querySelectorAll('.tabs button');
+var panels=document.querySelectorAll('.panel');
+function show(id){
+  tabs.forEach(function(tab){var on=tab.getAttribute('data-panel')===id;tab.classList.toggle('active',on);tab.setAttribute('aria-selected',String(on));});
+  panels.forEach(function(panel){panel.classList.toggle('active',panel.id===id);});
+  history.replaceState(null,'','#'+id);
+}
+tabs.forEach(function(tab){tab.addEventListener('click',function(){show(tab.getAttribute('data-panel'));});});
+var start=(location.hash||'#overview').slice(1);
+if(document.getElementById(start)) show(start);
+var reviewProject=document.getElementById('review-project');
+document.querySelectorAll('.project').forEach(function(btn){btn.addEventListener('click',function(){document.querySelectorAll('.project').forEach(function(b){b.classList.remove('active');});btn.classList.add('active');reviewProject.textContent=btn.getAttribute('data-project');document.getElementById('review-status').textContent='Status: waiting for review.';});});
+document.getElementById('approve-btn').addEventListener('click',function(){document.getElementById('review-status').textContent='Status: approved in demo.';document.getElementById('change-box').classList.remove('open');});
+document.getElementById('changes-btn').addEventListener('click',function(){document.getElementById('change-box').classList.add('open');document.getElementById('change-text').focus();});
+document.getElementById('send-change-btn').addEventListener('click',function(){var text=document.getElementById('change-text').value.trim();document.getElementById('review-status').textContent=text?'Status: change request saved in demo.':'Status: type a change first.';});
+document.querySelectorAll('.download').forEach(function(btn){btn.addEventListener('click',function(){var name=btn.getAttribute('data-file');var blob=new Blob(['Kenira demo download\n\n'+name+'\nSample file for the demo portal.'],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-demo.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);document.getElementById('file-status').textContent='Download started: '+name+'.';});});
+})();
+</script>
+</body>
+</html>
