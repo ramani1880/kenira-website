@@ -47,7 +47,7 @@
 <tr><td>Brand film master</td><td>Ready</td><td><button type="button" class="download" data-file="Brand film master">Download</button></td></tr>
 <tr><td>Social cutdowns</td><td>Ready</td><td><button type="button" class="download" data-file="Social cutdowns">Download</button></td></tr>
 <tr><td>Aerial selects</td><td>Ready</td><td><button type="button" class="download" data-file="Aerial selects">Download</button></td></tr></table>
-<p class="status" id="file-status">Demo downloads are sample text files.</p></div>
+<p class="status" id="file-status">Demo downloads are sample text files.</p><pre id="dl-manifest" hidden style="white-space:pre-wrap;background:#14110d;border:1px solid #3b3c36;border-radius:14px;padding:16px;color:#f2f1e9"></pre></div>
 </section>
 </main>
 <script>
@@ -65,10 +65,11 @@ if(document.getElementById(start)) show(start);
 var reviewProject=document.getElementById('review-project');
 document.querySelectorAll('.project').forEach(function(btn){btn.addEventListener('click',function(){document.querySelectorAll('.project').forEach(function(b){b.classList.remove('active');});btn.classList.add('active');reviewProject.textContent=btn.getAttribute('data-project');document.getElementById('review-status').textContent='Status: waiting for review.';});});
 document.getElementById('approve-btn').addEventListener('click',function(){document.getElementById('review-status').textContent='Status: approved in demo.';document.getElementById('change-box').classList.remove('open');});
-document.getElementById('changes-btn').addEventListener('click',function(){document.getElementById('change-box').classList.add('open');document.getElementById('change-text').focus();});
+document.getElementById('changes-btn').addEventListener('click',function(){document.getElementById('review-status').textContent='Status: waiting for review.';document.getElementById('change-box').classList.add('open');document.getElementById('change-text').focus();});
 document.getElementById('send-change-btn').addEventListener('click',function(){var text=document.getElementById('change-text').value.trim();document.getElementById('review-status').textContent=text?'Status: change request saved in demo.':'Status: type a change first.';});
-document.querySelectorAll('.download').forEach(function(btn){btn.addEventListener('click',function(){var name=btn.getAttribute('data-file');var blob=new Blob(['Kenira demo download\n\n'+name+'\nSample file for the demo portal.'],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-demo.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);document.getElementById('file-status').textContent='Download started: '+name+'.';});});
+document.querySelectorAll('.download').forEach(function(btn){btn.addEventListener('click',function(){var name=btn.getAttribute('data-file');var blob=new Blob(['Kenira demo download\n\n'+name+'\nSample file for the demo portal.'],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-demo.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);var body='Kenira demo download\n\n'+name+'\nSample file for the demo portal.';var m=document.getElementById('dl-manifest');if(m){m.hidden=false;m.textContent=body;m.scrollIntoView({behavior:'smooth',block:'nearest'});}document.getElementById('file-status').textContent='Download started: '+name+'. File details are shown below.';});});
 })();
+document.getElementById('reset-demo').addEventListener('click',function(){document.querySelectorAll('[data-tab]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-tab')==='overview');});document.querySelectorAll('.panel').forEach(function(x){x.classList.toggle('active',x.id==='overview');});document.getElementById('review-status').textContent='Status: waiting for review.';document.getElementById('change-box').classList.remove('open');document.getElementById('change-text').value='';document.getElementById('file-status').textContent='Demo downloads are sample text files.';var m=document.getElementById('dl-manifest');if(m){m.hidden=true;m.textContent='';}});
 </script>
 </body>
 </html>
