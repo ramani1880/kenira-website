@@ -51,7 +51,7 @@ a{color:inherit}
   .login-main{padding:56px 0 72px}
   .login-card{padding:32px 24px}
 }
-</style>
+.login-banner{height:120px;border-radius:18px;margin:0 0 28px;background:linear-gradient(180deg,#5b2745,#a64f55 55%,#21102b);position:relative;overflow:hidden}.login-banner:before{content:"";position:absolute;right:12%;top:14px;width:82px;height:82px;border-radius:50%;background:#ffe9b8;box-shadow:0 0 60px rgba(255,220,150,.55)}.login-banner:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-48px;height:100px;background:radial-gradient(ellipse at 25% 100%,#341633 0 42%,transparent 43%),radial-gradient(ellipse at 75% 105%,#170a1d 0 44%,transparent 45%)}.demo-link{display:block;text-align:center;border:1px solid var(--line);border-radius:100px;padding:13px 20px;margin-top:12px;text-decoration:none;color:var(--ink)}</style>
 </head>
 <body>
 <header class="site-head">
@@ -68,7 +68,7 @@ a{color:inherit}
 </header>
 
 <main class="wrap login-main">
-  <div class="kicker">Kenira, Inc. — Clients</div>
+  <div class="login-banner" aria-hidden="true"></div><div class="kicker">Kenira, Inc. — Clients</div>
   <h1>Client <em>login.</em></h1>
   <p class="lede">Your project files, drafts, and delivery links, in one place.</p>
 
@@ -80,14 +80,14 @@ a{color:inherit}
       <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
       <button type="submit">Sign in</button>
       <p class="login-note" id="login-note">Client accounts are not switched on yet. Email me at <a href="mailto:contact@kenirainc.com">contact@kenirainc.com</a> and I will send your files and access directly.</p>
-    </form>
+    </form><a class="demo-link" href="/demo/">Explore the demo portal</a>
     <p class="login-help">Need access? Email <a href="mailto:contact@kenirainc.com">contact@kenirainc.com</a> or call <a href="tel:+12676520409">(267) 652-0409</a>.</p>
   </div>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>© 2026 Kenira, Inc. &nbsp;·&nbsp; Based in Pennsylvania &nbsp;·&nbsp; Serving the East Coast</span>
+    <span>© 2026 Kenira, Inc.</span>
     <span><a href="/">Home</a> &nbsp;·&nbsp; <a href="/blog/">Blog</a> &nbsp;·&nbsp; <a href="/#contact">Contact</a> &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="/terms.html">Terms</a></span>
   </div>
 </footer>
