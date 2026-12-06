@@ -397,6 +397,13 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
 .view.active .hero-line>span{animation:none!important;transform:none!important}
 .hero-scene{animation:scenePan 18s ease-in-out infinite alternate}
 @keyframes scenePan{from{background-position:50% 50%}to{background-position:56% 46%}}
+
+/* Match draft: corner HUD, centered-right sun, layered ridge speeds, full-width chapters */
+.hero-hud span:nth-child(2){display:none}.hero-scene .sun{right:18%;top:30%}
+.hero-scene .ridge{animation-duration:60s}.hero-scene .ridge:before{animation-duration:35s}.hero-scene .ridge:after{animation-duration:18s}
+.chapter-top{display:block}.chapter .label{margin-bottom:18px}.chapter .deck{margin:24px 0 0;max-width:900px}
+.service-item{padding:22px 0}.work-card,.work-card:nth-child(2),.work-card:nth-child(3){grid-column:span 4;margin-top:0}
+@media(max-width:760px){.work-card,.work-card:nth-child(2),.work-card:nth-child(3){grid-column:1;margin-top:34px}.work-card:first-child{margin-top:0}}
 </style>
 </head>
 <body>
