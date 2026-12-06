@@ -458,6 +458,13 @@ body{background:#0b0710}.view{background:#0b0710}
 /* Raise ridges into view; contact theme */
 .hero-scene .ridge{bottom:12%!important}
 .contact-stage{position:relative;overflow:hidden}.contact-stage:after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%20320%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C190%20C180%2C120%20320%2C250%20520%2C180%20C720%2C110%20880%2C230%201080%2C160%20C1240%2C110%201360%2C160%201440%2C190%20L1440%2C320%20L0%2C320%20Z%27%20fill%3D%27%232b1530%27/%3E%3C/svg%3E");background-size:50% 100%;background-repeat:repeat-x;opacity:.5;pointer-events:none}
+
+/* Claude-style landscape: sun on horizon, big smooth hills */
+.hero-scene .ridge{display:none!important}
+.hero-scene .sun{bottom:40%!important;top:auto!important;right:20%!important;left:auto!important;width:190px!important;height:190px!important;transform:none!important;background:radial-gradient(circle,#fff6d8 0%,#ffe9b0 70%,#ffd98a 100%)!important}
+.mountains{position:absolute;left:0;bottom:0;width:200%;height:48%;pointer-events:none}
+.mountains .m-far{animation:mLoop 120s linear infinite}.mountains .m-mid{animation:mLoop 80s linear infinite}.mountains .m-fore{animation:mLoop 50s linear infinite}
+@keyframes mLoop{from{transform:translateX(0)}to{transform:translateX(-1440px)}}
 </style>
 </head>
 <body>
@@ -483,7 +490,7 @@ body{background:#0b0710}.view{background:#0b0710}
 
   <main>
     <section class="view" data-page="home">
-      <div class="hero wrap"><div class="hero-scene" aria-hidden="true"><div class="sun"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="bird bird-a">⌒</div><div class="bird bird-b">⌒</div><div class="ridge"></div></div><div class="hero-hud" aria-hidden="true"><span><span class="rec-dot"></span>REC</span><span>4K · 24 fps · golden hour</span><span id="hero-timecode">00:00:00:00</span></div>
+      <div class="hero wrap"><div class="hero-scene" aria-hidden="true"><div class="sun"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="bird bird-a">⌒</div><div class="bird bird-b">⌒</div><svg class="mountains" viewBox="0 0 2880 400" preserveAspectRatio="none" aria-hidden="true"><g class="m-far"><path d="M0,210 C240,150 480,260 720,150 C960,170 1200,260 1440,210 L1440,400 L0,400 Z" fill="#7a3b4f"/><path d="M0,210 C240,150 480,260 720,150 C960,170 1200,260 1440,210 L1440,400 L0,400 Z" fill="#7a3b4f" transform="translate(1440,0)"/></g><g class="m-mid"><path d="M0,260 C240,200 480,310 720,200 C960,220 1200,310 1440,260 L1440,400 L0,400 Z" fill="#4a2140"/><path d="M0,260 C240,200 480,310 720,200 C960,220 1200,310 1440,260 L1440,400 L0,400 Z" fill="#4a2140" transform="translate(1440,0)"/></g><g class="m-fore"><path d="M0,320 C240,270 480,350 720,270 C960,290 1200,350 1440,320 L1440,400 L0,400 Z" fill="#1c0b1e"/><path d="M0,320 C240,270 480,350 720,270 C960,290 1200,350 1440,320 L1440,400 L0,400 Z" fill="#1c0b1e" transform="translate(1440,0)"/></g></svg></div><div class="hero-hud" aria-hidden="true"><span><span class="rec-dot"></span>REC</span><span>4K · 24 fps · golden hour</span><span id="hero-timecode">00:00:00:00</span></div>
         <h1><span class="hero-line"><span>Stories that <em>move.</em></span></span><span class="hero-line"><span>Images that stay.</span></span></h1>
         <p class="hero-copy">Kenira creates custom films, photography, aerial work and motion design for ideas that deserve to be seen clearly.</p>
         <div class="hero-side"><a class="hero-phone" style="color:#ffffff;font-weight:700" href="tel:+12676520409">(267) 652-0409</a><span>Full-service production</span><span class="scroll-cue">Explore</span></div>
