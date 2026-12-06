@@ -371,6 +371,10 @@
 .service-catalog,.work-grid,.about-lead,.industries,.contact-stage{background:radial-gradient(circle at 92% 0%,rgba(217,130,99,.12),transparent 34%),radial-gradient(circle at 4% 20%,rgba(91,39,69,.16),transparent 38%)}
 .work-strip div{background:linear-gradient(180deg,rgba(217,130,99,.16),rgba(255,255,255,.03));box-shadow:0 18px 50px rgba(0,0,0,.18)}
 .work-card .frame{box-shadow:0 24px 70px rgba(0,0,0,.28)}
+
+/* Full-bleed hero + phone fit */
+html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100vw;transform:translateX(-50%)}
+@media(max-width:760px){.hero-scene .sun{right:4%;top:24%;width:82px;height:82px}.hero-scene .cloud-a{left:2%;top:9%;width:170px}.hero-scene .cloud-b{left:38%;top:5%;width:150px}.hero-scene .bird-a{left:8%;top:18%}.hero-scene .bird-b{left:48%;top:12%}.hero-hud{left:0;right:0}}
 </style>
 </head>
 <body>
