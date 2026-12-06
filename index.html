@@ -411,6 +411,13 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
 .hero-scene .ridge:before{background:#1b0b22;clip-path:polygon(0 70%,8% 45%,16% 66%,24% 38%,32% 62%,40% 48%,48% 68%,56% 42%,64% 64%,72% 46%,80% 66%,88% 40%,96% 62%,100% 55%,100% 100%,0 100%)}
 .hero-scene .ridge:after{background:#12071a;clip-path:polygon(0 78%,10% 55%,20% 74%,30% 50%,40% 72%,50% 58%,60% 76%,70% 52%,80% 74%,90% 56%,100% 70%,100% 100%,0 100%)}
 .intro,.industries-head,.path-head{display:block}
+
+/* All-at-once draft match + phone visibility */
+.hero-scene .sun{left:calc(50% + min(20vw,430px));right:auto;top:40%;width:clamp(130px,17vw,270px);height:auto;aspect-ratio:1;transform:translate(-50%,-50%)}
+.hero-scene .ridge{background:#55224f;animation-duration:110s}.hero-scene .ridge:before{background:#33133c;animation-duration:70s}.hero-scene .ridge:after{background:#150722;animation-duration:40s}
+.work-card{grid-column:span 7}.work-card:nth-child(2){grid-column:6/span 7;margin-top:12vw}.work-card:nth-child(3){grid-column:2/span 8;margin-top:5vw}
+.phone-link{color:var(--ink);text-decoration:none;white-space:nowrap}.hero-phone{display:inline-block;margin-top:18px;color:#f2f1e9;text-decoration:none;border-bottom:1px solid #fd5538}
+@media(max-width:760px){.work-card,.work-card:nth-child(2),.work-card:nth-child(3){grid-column:1;margin-top:34px}.work-card:first-child{margin-top:0}.hero-scene .sun{left:60%;top:34%;width:min(38vw,200px)}}
 </style>
 </head>
 <body>
@@ -430,7 +437,7 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
       <a class="nav-link" href="#about" data-route="about">About</a>
       <a class="nav-link" href="#contact" data-route="contact">Contact</a>
       <a class="nav-link" href="/login/">Client Login</a>
-      <a class="project-link" href="#contact" data-route="contact">Start a project ↗</a>
+      <a class="phone-link" href="tel:+12676520409">(267) 652-0409</a><a class="project-link" href="#contact" data-route="contact">Start a project ↗</a>
     </nav>
   </header>
 
@@ -485,7 +492,7 @@ html,body{overflow-x:clip}.hero{overflow:visible}.hero-scene{left:50%;width:100v
         <article class="service-item reveal"><span class="n">10</span><h2>Site monitoring</h2><div><strong>See progress. Protect investment.</strong><p>Ongoing construction documentation that supports oversight and creates a valuable visual record for future promotion.</p></div></article>
         <article class="service-item reveal"><span class="n">11</span><h2>Testimonial videos</h2><div><strong>Trust, in their own words</strong><p>Carefully produced interviews that keep the human voice at the center and turn customer experience into credible brand proof.</p></div></article>
       </div>
-      <footer><b>Have a different brief?</b><span class="footer-signature"><span class="wordmark" aria-label="Kenira, Inc."><span class="wordmark-main">ken<span class="wordmark-serif">ira</span></span><span class="wordmark-inc">inc.</span></span><small>Flexible, purpose-built production</small></span></footer>
+      <footer><b>Have a different brief? <a href="tel:+12676520409">(267) 652-0409</a></b><span class="footer-signature"><span class="wordmark" aria-label="Kenira, Inc."><span class="wordmark-main">ken<span class="wordmark-serif">ira</span></span><span class="wordmark-inc">inc.</span></span><small>Flexible, purpose-built production</small></span></footer>
     </section>
 
     <section class="view" data-page="work">
